@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+pandas
+numpy
+matplotlib
+statsmodels
+torch
+fastapi
+uvicorn[standard]
+yt-dlp
